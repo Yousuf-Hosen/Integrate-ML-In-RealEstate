@@ -1,0 +1,11 @@
+Django
+Pillow
+psycopg2
+psycopg2-binary
+pytz
+sqlparse
+joblib
+scikit-learn==1.5.1
+numpy
+pandas
+django-widget-tweaks
